@@ -25,6 +25,5 @@ h3 { font-size: 17px; margin: 22px 0 4px; }
 .lang { display: flex; gap: 10px; font-size: 14px; color: var(--muted); }
 .updated { color: var(--muted); font-size: 14px; }
 section[lang] + section[lang] { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 8px; }
-.pending { background: #fff3c4; padding: 0 3px; border-radius: 3px; }
 footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 32px; font-size: 14px; color: var(--muted); }
 footer a { margin-right: 14px; }
